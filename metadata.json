@@ -1,0 +1,6 @@
+{
+  "name": "Resolve em Casa",
+  "description": "Aprenda a resolver reparos em casa passo a passo no celular, sem chamar marido de aluguel para tudo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
